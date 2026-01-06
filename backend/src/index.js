@@ -16,7 +16,7 @@ app.use(cors({
   origin: [
     'http://localhost:5173',
     'http://localhost:5174',
-    'https://digital-wallet-ebon.vercel.app'
+    'https://zest-wallet-znzk.vercel.app'
   ],
   credentials: true
 }));
@@ -53,11 +53,3 @@ app.use((req, res) => {
 
 // Export for Vercel
 module.exports = app;
-
-// Start server when run directly (useful for local development)
-if (require.main === module) {
-  const PORT = process.env.PORT || 5000;
-  app.listen(PORT, () => {
-    console.log(`Server listening on port ${PORT}`);
-  });
-}
